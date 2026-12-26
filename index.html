@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#171613" />
+    <meta name="description" content="Yvone Bijouterie — bijoux soigneusement sélectionnés à Butembo. Découvrez notre collection et commandez sur WhatsApp." />
+    <meta property="og:title" content="Yvone Bijouterie — L’élégance, simplement" />
+    <meta property="og:description" content="Découvrez notre collection de bijoux à Butembo et commandez directement sur WhatsApp." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <title>Yvone Bijouterie — L’élégance, simplement</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <div id="auth-screen" class="auth-screen">
+      <section class="auth-story" aria-label="Bienvenue chez Yvone Bijouterie">
+        <a class="wordmark auth-wordmark" href="#" aria-label="Yvone Bijouterie, accueil">
+          <span class="wordmark-mark">Y</span><span>YVONE <small>BIJOUTERIE</small></span>
+        </a>
+        <div class="auth-story-copy">
+          <span class="eyebrow"><span class="eyebrow-line"></span> L’élégance de Butembo</span>
+          <h1>Un éclat qui<br />vous ressemble.</h1>
+          <p>Des pièces choisies avec soin, pour les instants qui comptent et ceux que l’on veut rendre inoubliables.</p>
+        </div>
+        <p class="auth-story-footer">BUTEMBO · RÉPUBLIQUE DÉMOCRATIQUE DU CONGO</p>
+      </section>
+
+      <main class="auth-panel">
+        <div class="auth-box">
+          <a class="wordmark auth-mobile-wordmark" href="#" aria-label="Yvone Bijouterie">
+            <span class="wordmark-mark">Y</span><span>YVONE <small>BIJOUTERIE</small></span>
+          </a>
+          <span class="eyebrow">BIENVENUE CHEZ YVONE</span>
+          <h2 id="auth-title">Ravie de vous retrouver.</h2>
+          <p class="auth-subtitle" id="auth-subtitle">Connectez-vous pour découvrir notre collection.</p>
+
+          <button id="google-sign-in" class="button button-google" type="button">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5Z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.25 5.48-4.73 7.18l7.27 5.64c4.25-3.92 6.7-9.7 6.7-17.29Z"/><path fill="#FBBC05" d="M10.53 28.59a14.4 14.4 0 0 1 0-9.18l-7.98-6.19a23.98 23.98 0 0 0 0 21.56l7.98-6.19Z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.9-5.8l-7.27-5.64c-2.02 1.35-4.6 2.15-8.63 2.15-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48Z"/></svg>
+            Continuer avec Google
+          </button>
+
+          <div class="auth-divider"><span></span><small>OU AVEC VOTRE E-MAIL</small><span></span></div>
+          <form id="email-form" class="email-form">
+            <label for="email">Adresse e-mail</label>
+            <input id="email" name="email" type="email" placeholder="vous@exemple.com" autocomplete="email" required />
+            <label for="password">Mot de passe</label>
+            <input id="password" name="password" type="password" placeholder="6 caractères minimum" autocomplete="current-password" minlength="6" required />
+            <button id="reset-password" class="reset-password" type="button">Mot de passe oublié ?</button>
+            <button id="email-submit" class="button button-dark" type="submit">Se connecter <span aria-hidden="true">→</span></button>
+          </form>
+
+          <p class="auth-switch"><span id="auth-switch-copy">Vous n’avez pas encore de compte ?</span> <button id="auth-switch" type="button">Créer un compte</button></p>
+          <p id="auth-message" class="auth-message" role="status" aria-live="polite"></p>
+          <a id="firebase-guide" class="firebase-guide" href="README.md#3-configurer-la-connexion-google-et-firebase">Configuration Firebase requise · Voir les étapes du guide ↗</a>
+          <p class="privacy-note">En continuant, vous accédez à une expérience pensée avec soin, au cœur de Butembo.</p>
+        </div>
+      </main>
+    </div>
+
+    <div id="storefront" class="storefront" hidden>
+      <div class="announcement">Une attention délicate, pour chaque occasion <span>✦</span> Écrivez-nous sur WhatsApp</div>
+      <header class="site-header">
+        <a class="wordmark" href="#accueil" aria-label="Yvone Bijouterie, accueil">
+          <span class="wordmark-mark">Y</span><span>YVONE <small>BIJOUTERIE</small></span>
+        </a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+        <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+          <a href="#collection">La collection</a><a href="#maison">Notre maison</a><a href="#boutique">Nous trouver</a>
+        </nav>
+        <div class="header-actions">
+          <a class="header-whatsapp" href="https://wa.me/243830427470?text=Bonjour%20Yvone%20Bijouterie%2C%20je%20souhaite%20d%C3%A9couvrir%20votre%20collection." target="_blank" rel="noopener noreferrer">Nous contacter <span>↗</span></a>
+          <button id="sign-out" class="sign-out" type="button" aria-label="Se déconnecter">Quitter</button>
+        </div>
+      </header>
+
+      <main>
+        <section id="accueil" class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow"><span class="eyebrow-line"></span> BIJOUX CHOISIS AVEC CŒUR</span>
+            <h1>La beauté des<br /><em>instants précieux.</em></h1>
+            <p>Une collection délicate, inspirée par vous. Trouvez le bijou qui raconte votre histoire.</p>
+            <a class="button button-gold" href="#collection">Découvrir la collection <span>↓</span></a>
+            <div class="hero-note"><span class="hero-note-stars">★★★★★</span><span>Une touche d’élégance, chaque jour.</span></div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-image" role="img" aria-label="Bijoux dorés raffinés"></div>
+            <div class="hero-caption"><span>LA SÉLECTION YVONE</span><span>01 — 06</span></div>
+            <div class="hero-roundel"><span>À PORTER<br />À AIMER<br /><b>✦</b></span></div>
+          </div>
+        </section>
+
+        <section class="promise-strip" aria-label="Nos engagements">
+          <div><span>✦</span> Une sélection soignée</div><i></i><div><span>✦</span> Un accueil attentionné</div><i></i><div><span>✦</span> À Butembo, tout près de vous</div>
+        </section>
+
+        <section id="collection" class="collection section-pad">
+          <div class="section-heading">
+            <div><span class="eyebrow">LE PETIT DÉTAIL QUI CHANGE TOUT</span><h2>La collection <em>Yvone</em></h2></div>
+            <p>Des bijoux à offrir, à s’offrir, et à garder près de soi.</p>
+          </div>
+          <div id="category-filters" class="category-filters" aria-label="Filtrer les bijoux"></div>
+          <div id="product-grid" class="product-grid" aria-live="polite"></div>
+          <p class="collection-footnote">Une pièce vous plaît ? Écrivez-nous pour connaître sa disponibilité et son prix.</p>
+        </section>
+
+        <section id="maison" class="about-section">
+          <div class="about-image" role="img" aria-label="Détail d'une parure élégante"></div>
+          <div class="about-copy"><span class="eyebrow"><span class="eyebrow-line"></span> NOTRE MAISON</span><h2>La beauté se cache<br />dans <em>l’attention.</em></h2><p>Yvone Bijouterie est née d’une envie simple : rendre les petits moments encore plus beaux. Nous sélectionnons chaque pièce avec attention, pour vous accompagner dans vos célébrations comme dans le quotidien.</p><p>Un conseil, une envie, un cadeau à trouver ? Nous serons heureuses de vous guider.</p><a class="text-link" href="https://wa.me/243830427470?text=Bonjour%20Yvone%20Bijouterie%2C%20j%27aimerais%20en%20savoir%20plus%20sur%20votre%20boutique." target="_blank" rel="noopener noreferrer">Faisons connaissance <span>↗</span></a></div>
+        </section>
+
+        <section id="boutique" class="visit-section section-pad">
+          <div class="visit-copy"><span class="eyebrow">TOUT PRÈS DE VOUS</span><h2>Une adresse à<br /><em>Butembo.</em></h2><p>Notre boutique vous accueille à Butembo, en République démocratique du Congo. Passez nous voir ou contactez-nous : nous serons ravies de vous aider à trouver votre prochain coup de cœur.</p><div class="visit-address"><span class="address-icon">⌖</span><span><b>Yvone Bijouterie</b><small>Butembo, Nord-Kivu<br />République démocratique du Congo</small></span></div><a class="button button-dark" href="https://wa.me/243830427470?text=Bonjour%20Yvone%20Bijouterie%2C%20je%20souhaite%20conna%C3%AEtre%20votre%20adresse%20%C3%A0%20Butembo." target="_blank" rel="noopener noreferrer">Nous écrire sur WhatsApp <span>↗</span></a></div>
+          <div class="visit-art"><div class="visit-art-inner"><span class="visit-star">✦</span><span class="visit-script">Yvone</span><span class="visit-art-label">UN PETIT ÉCLAT DE BEAUTÉ<br />AU CŒUR DE BUTEMBO</span></div></div>
+        </section>
+      </main>
+
+      <footer class="site-footer"><a class="wordmark footer-wordmark" href="#accueil"><span class="wordmark-mark">Y</span><span>YVONE <small>BIJOUTERIE</small></span></a><p>Des bijoux choisis avec cœur, à Butembo.</p><a class="footer-contact" href="https://wa.me/243830427470" target="_blank" rel="noopener noreferrer">+243 830 427 470 <span>↗</span></a><small class="copyright">© <span id="year"></span> Yvone Bijouterie · Tous droits réservés</small></footer>
+    </div>
+  </body>
+</html>
